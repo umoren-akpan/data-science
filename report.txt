@@ -1,0 +1,8 @@
+Ada,91, A
+Chi,85, B
+Tolu,78, C
+Esther,75, C
+Emeka,64, D
+Ubong,60, D
+Vitoria,45, F
+Tom,35, F
